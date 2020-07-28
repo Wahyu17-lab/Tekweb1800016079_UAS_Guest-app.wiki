@@ -22,7 +22,7 @@ Langkah - langkah pembuatan antara lain sebagai berikut :
 
 ![3](https://user-images.githubusercontent.com/62318181/88656847-238c7e00-d0fb-11ea-903c-df8e8c19c41e.JPG)
 
-5. Kemudian membuat desain halaman utamanya, didalam file app.component.html. masukkan kode seperti dibawah ini : 
+5. Kemudian membuat desain halaman utama, didalam file app.component.html. masukkan kode seperti dibawah ini : 
 
 ![c](https://user-images.githubusercontent.com/62318181/88657116-94cc3100-d0fb-11ea-8683-397de82ad86f.JPG)
 
@@ -42,4 +42,20 @@ Langkah - langkah pembuatan antara lain sebagai berikut :
 
 ![4e](https://user-images.githubusercontent.com/62318181/88660102-52f1b980-d100-11ea-9286-7d61eb9d9841.JPG)
 
+9. Setelah itu membuat desain untuk halaman  admin, dengan masuk ke admin.component.html seperti dibawah ini : 
+![4f](https://user-images.githubusercontent.com/62318181/88662816-b7af1300-d104-11ea-99fc-45983f39ef8d.JPG)
+
+lalu untuk mengatur style dengan mengaturnya melalui admin.component.css seperti di bawah ini : 
+
+![4g](https://user-images.githubusercontent.com/62318181/88663242-753a0600-d105-11ea-9024-e6a6ed49e553.JPG)
+
+10. Selanjutnya membuat componen untuk tambah-data. Lakukan dengan perintah _ng g c tambah-data_, lalu buka file tambah-data.component.html dan tambahkan kode seperti dibawah ini : 
+
+![4h](https://user-images.githubusercontent.com/62318181/88663918-7ddf0c00-d106-11ea-93ba-cb8ea6ccac66.JPG)
+
+![f](https://user-images.githubusercontent.com/62318181/88664737-b7fcdd80-d107-11ea-9598-33f41281af8d.JPG)
+
+11. Setelah itu update kode yang ada di app.module.ts seperti dibawah ini
+
+![g](https://user-images.githubusercontent.com/62318181/88664954-1033df80-d108-11ea-9e7b-7198b32c068a.JPG)
 
