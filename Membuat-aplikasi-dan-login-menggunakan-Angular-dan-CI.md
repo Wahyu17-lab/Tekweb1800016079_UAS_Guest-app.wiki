@@ -12,3 +12,24 @@ Langkah - langkah pembuatan antara lain sebagai berikut :
 
 ![a](https://user-images.githubusercontent.com/62318181/88643989-9c380e00-d0ec-11ea-8499-adb646d0b127.JPG)
 
+![b](https://user-images.githubusercontent.com/62318181/88656314-4cf8da00-d0fa-11ea-8c8c-3da95fe1106d.JPG)
+
+3. Kemudian buka app.module.ts dan tambahkan module material desain yang sudah kita buat.
+
+![2a](https://user-images.githubusercontent.com/62318181/88656487-9a754700-d0fa-11ea-98dc-8ee7a885b013.JPG)
+
+4. Buka app-routing.module.ts kemudian import LoginComponent dan adminComponent lalu tambahkan objek route di dalam Routes seperti dibawah ini : 
+
+![3](https://user-images.githubusercontent.com/62318181/88656847-238c7e00-d0fb-11ea-903c-df8e8c19c41e.JPG)
+
+5. Kemudian membuat desain halaman utamanya, didalam file app.component.html. masukkan kode seperti dibawah ini : 
+
+![c](https://user-images.githubusercontent.com/62318181/88657116-94cc3100-d0fb-11ea-8683-397de82ad86f.JPG)
+
+6. Kemudian membuat desain untuk halaman login, dengan cara buka login.component.html nya untuk membuat tampilan login form. Masukkan kode seperti dibawah ini : 
+
+![d](https://user-images.githubusercontent.com/62318181/88658049-0e185380-d0fd-11ea-8f4d-c846410115ea.JPG)
+
+ dan untuk mengaturnya style nya jangan lupa untuk masukkan kode nya didalam css nya speerti dibawah ini : 
+
+![e](https://user-images.githubusercontent.com/62318181/88658682-02795c80-d0fe-11ea-96e7-ad5925471f5b.JPG)
