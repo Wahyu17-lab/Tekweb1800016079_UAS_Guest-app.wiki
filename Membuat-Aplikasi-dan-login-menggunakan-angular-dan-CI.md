@@ -2,7 +2,7 @@ Aplikasi yang akan kita buat adalah aplikasi Restoran yang memenuhi fungsional d
 
 Langkah - langkah pembuatan antara lain sebagai berikut :
 1. Membuat project baru pada Angular , hal ini dapat dilakukan melalui cmd(command line). yaitu dengan 
-   memasukkan perintah ng new resto, kemudian akan muncul output dialog would you like to add Angular Routing 
-   ? (y/N). kemudian ketikkan Y untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman. 
-   Membuat component tambah-data, login dan home ng g c tambah-data, ng g c login dan ng g c todo makan akan 
-   menghasilkan seperti di bawah ini:
+   memasukkan perintah ng new guest-app,  setelah itu membuat component login dan admin. lakukan langkahya dengan menggunakan perintah _ng g c login_ dan _ng g c admin_  didalam cmd. seperti di bawah ini : 
+
+![1 b (2)](https://user-images.githubusercontent.com/62318181/88642001-1dda6c80-d0ea-11ea-9dd5-4a2bddb7838e.JPG)
+
