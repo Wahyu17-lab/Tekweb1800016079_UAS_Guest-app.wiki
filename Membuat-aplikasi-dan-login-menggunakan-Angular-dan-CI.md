@@ -59,3 +59,12 @@ lalu untuk mengatur style dengan mengaturnya melalui admin.component.css seperti
 
 ![g](https://user-images.githubusercontent.com/62318181/88664954-1033df80-d108-11ea-9e7b-7198b32c068a.JPG)
 
+12. Setelah itu kita buat database seperti yang kita butuhkan untuk aplikasi yang kita buat  
+![h](https://user-images.githubusercontent.com/62318181/88666370-2e9ada80-d10a-11ea-9b8e-9b067387dbed.JPG)
+
+13. kita letakkan file CI yang kita unduh ke htdocs didalam xampp, selanjutnya mengatur Koneksi HTTP Angular pada app.module.ts . masukkan kodenya seperti dibawah ini : 
+
+![i](https://user-images.githubusercontent.com/62318181/88667567-bf25ea80-d10b-11ea-8ad5-e4a896a9c795.JPG)
+
+14. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
+ng g service api
