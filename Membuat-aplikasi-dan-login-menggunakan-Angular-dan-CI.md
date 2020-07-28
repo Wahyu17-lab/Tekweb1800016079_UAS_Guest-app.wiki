@@ -30,6 +30,16 @@ Langkah - langkah pembuatan antara lain sebagai berikut :
 
 ![d](https://user-images.githubusercontent.com/62318181/88658049-0e185380-d0fd-11ea-8f4d-c846410115ea.JPG)
 
- dan untuk mengaturnya style nya jangan lupa untuk masukkan kode nya didalam css nya speerti dibawah ini : 
+ dan untuk mengaturnya style nya jangan lupa untuk masukkan kode nya didalam css nya seperti dibawah ini : 
 
 ![e](https://user-images.githubusercontent.com/62318181/88658682-02795c80-d0fe-11ea-96e7-ad5925471f5b.JPG)
+
+7. Setelah itu sesuaikan lagi kode yang berada di app.module.ts seperti kode dibawah ini
+
+![4d](https://user-images.githubusercontent.com/62318181/88659718-b4fdef00-d0ff-11ea-8492-ebb6769de3c5.JPG)
+
+8. Selanjutnya buka file login.component.ts untuk menambahkan navigasi agar bisa terhubung ke halaman admin. Sesuaikan seperti dibawah ini
+
+![4e](https://user-images.githubusercontent.com/62318181/88660102-52f1b980-d100-11ea-9286-7d61eb9d9841.JPG)
+
+
