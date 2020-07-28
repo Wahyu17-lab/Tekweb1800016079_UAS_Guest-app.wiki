@@ -1,4 +1,4 @@
-Aplikasi yang akan kita buat adalah aplikasi Restoran yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data.Adapun yang dibutuhkan adalah Node Js, Angular CLI, Material for design , dan xampp. 
+Aplikasi yang akan kita buat adalah aplikasi Guest-app yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data.Adapun yang dibutuhkan adalah Node Js, Angular CLI, Material for design , dan xampp. 
 
 Langkah - langkah pembuatan antara lain sebagai berikut :
 1. Membuat project baru pada Angular , hal ini dapat dilakukan melalui cmd(command line). yaitu dengan 
