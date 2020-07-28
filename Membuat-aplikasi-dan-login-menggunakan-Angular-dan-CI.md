@@ -100,9 +100,10 @@ Setelah itu kita tambahkan fungsi simpan data pada tambah-data.component.ts
 
 lalu kita tambahkan fungsi edit data pada admin.component.ts
 
-![r](https://user-images.githubusercontent.com/62318181/88672573-cd770500-d111-11ea-902d-ef84f9d2c6b6.JPG
+![r](https://user-images.githubusercontent.com/62318181/88672573-cd770500-d111-11ea-902d-ef84f9d2c6b6.JPG)
 
 untuk konfirmasi hapus , kita harus melakukan perintah ng g c dialog-konfirmasi. buka file yang sudah dibuat dan update kode seperti dibawah ini
 
 ![s](https://user-images.githubusercontent.com/62318181/88673057-5ee67700-d112-11ea-84fb-1ab16978fa8f.JPG)
 
+Selesai membuat maka lakukan percobaan dengan menggunakan cmd dan masuk ke dalam folder guest-app dan lakukan perintah ng serve.
