@@ -107,3 +107,31 @@ untuk konfirmasi hapus , kita harus melakukan perintah ng g c dialog-konfirmasi.
 ![s](https://user-images.githubusercontent.com/62318181/88673057-5ee67700-d112-11ea-84fb-1ab16978fa8f.JPG)
 
 Selesai membuat maka lakukan percobaan dengan menggunakan cmd dan masuk ke dalam folder guest-app dan lakukan perintah ng serve.
+
+Tampilan Login
+
+![login](https://user-images.githubusercontent.com/62318181/88675359-0ebce400-d115-11ea-94b9-4221df2f631e.JPG)
+
+Tampilan berhasil login
+
+![tampilan sukses](https://user-images.githubusercontent.com/62318181/88675432-23997780-d115-11ea-8f70-bd81f8b2e72a.JPG)
+
+Tampilan ketika tambah
+
+![tambah](https://user-images.githubusercontent.com/62318181/88675630-4f1c6200-d115-11ea-8c52-a00fec3753fd.JPG)
+
+Tampilan berhasil tambah
+
+![brhasil tambah](https://user-images.githubusercontent.com/62318181/88675757-76732f00-d115-11ea-8736-7581dd90f90f.JPG)
+
+Tampilan berhasil edit
+
+![setelah edit](https://user-images.githubusercontent.com/62318181/88675889-a1f61980-d115-11ea-91dc-56fb7409ec3b.JPG)
+
+Tampilan Hapus
+
+![tampilan hapus](https://user-images.githubusercontent.com/62318181/88676013-c81bb980-d115-11ea-8b0a-b33e3d29fea6.JPG)
+
+Tampilan berhasil hapus
+
+![berhasil hapus](https://user-images.githubusercontent.com/62318181/88676121-e7b2e200-d115-11ea-9f3f-cfccc0782a1b.JPG)
