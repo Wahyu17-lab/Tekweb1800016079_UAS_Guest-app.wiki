@@ -66,5 +66,43 @@ lalu untuk mengatur style dengan mengaturnya melalui admin.component.css seperti
 
 ![i](https://user-images.githubusercontent.com/62318181/88667567-bf25ea80-d10b-11ea-8ad5-e4a896a9c795.JPG)
 
-14. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal.
-ng g service api
+14. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah _ng g service api_ melalui terminal.Perintah ini akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts.
+
+15. Kemudian update kode pada file api.service.ts menjadi seperti berikut ini :
+
+![j](https://user-images.githubusercontent.com/62318181/88668618-0fea1300-d10d-11ea-950f-b717dfffa2ad.JPG)
+
+16. Setelah itu, memanggil data pada server kita update kode pada file admin.component.ts menjadi seperti berikut : 
+
+![k](https://user-images.githubusercontent.com/62318181/88669697-6b68d080-d10e-11ea-8b19-884c48480e72.JPG)
+
+![l](https://user-images.githubusercontent.com/62318181/88669706-6c99fd80-d10e-11ea-9a0e-daeb83dc3bd6.JPG)
+
+17. Setelah itu hubungkan database dengan aplikasi dengan masuk ke config lalu database.php
+
+![m](https://user-images.githubusercontent.com/62318181/88670437-43c63800-d10f-11ea-9ecc-82c844f370fd.JPG)
+
+18. Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+
+![n](https://user-images.githubusercontent.com/62318181/88671091-162dbe80-d110-11ea-9bde-8c165266ffc7.JPG)
+
+19. Selanjutnya update file api.service.ts seperti sebagai berikut : 
+
+![o](https://user-images.githubusercontent.com/62318181/88671299-55f4a600-d110-11ea-8637-9c522dae78dd.JPG)
+
+20. Kemudian kita update tambah-data.component.html menjadi sebagai berikut : 
+
+![p](https://user-images.githubusercontent.com/62318181/88671860-fe0a6f00-d110-11ea-8f24-6299675190ea.JPG)
+
+Setelah itu kita tambahkan fungsi simpan data pada tambah-data.component.ts
+
+![q](https://user-images.githubusercontent.com/62318181/88672222-69544100-d111-11ea-983f-f483cdac04d5.JPG)
+
+lalu kita tambahkan fungsi edit data pada admin.component.ts
+
+![r](https://user-images.githubusercontent.com/62318181/88672573-cd770500-d111-11ea-902d-ef84f9d2c6b6.JPG
+
+untuk konfirmasi hapus , kita harus melakukan perintah ng g c dialog-konfirmasi. buka file yang sudah dibuat dan update kode seperti dibawah ini
+
+![s](https://user-images.githubusercontent.com/62318181/88673057-5ee67700-d112-11ea-84fb-1ab16978fa8f.JPG)
+
